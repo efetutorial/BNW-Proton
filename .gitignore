@@ -1,0 +1,34 @@
+# Keep the repository limited to its portable launcher scripts and docs.
+/*
+!/.gitignore
+!/README.md
+!/start-bnw.sh
+!/setup-bnw.sh
+!/proton-settings.reg
+!/.runtime/
+/.runtime/*
+!/.runtime/download-relay.py
+!/.runtime/launcher-network-compat.c
+!/.runtime/launcher-network-compat.exe
+!/.runtime/compat-addresses.h
+
+# User data, installed software, downloaded assets, and generated logs.
+/proton-clean/
+/proton-ge/
+/wine-prefix/
+/app/
+/extracted/
+/webview109/
+/BNW Launcher.exe
+/launcher*.png
+/launcher.log
+/.runtime/download-cache/
+/.runtime/*.log
+/.runtime/*probe*/
+/.runtime/update-extracted/
+/.runtime/*.exe
+!/.runtime/launcher-network-compat.exe
+/.runtime/launcher-network-compat-*.exe
+/.runtime/*.bak
+/.runtime/*.tmp
+/.runtime/__pycache__/
